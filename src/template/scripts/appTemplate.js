@@ -1,0 +1,42 @@
+import "../../styles/base.scss";
+import "../styles/template.scss";
+import "../styles/monokai-sublime.css";
+import { Core } from '/src/scripts/libs/core.js';
+import modal from '/src/scripts/libs/modal/index.js';
+import hljs from 'highlight.js';
+
+window.addEventListener('load', () => {
+  /* ブレイクポイント指定：タブレット,スマホ */
+  appModal.initialize(1024,767);
+});
+
+class AppTemplate extends Core {
+/*
+  使用可能な定数・変数一覧  -----------------------------------------------
+  ● UAなど：this.USER
+  ● 画面サイズなど：this.win
+  ● メディアクエリ：this.mql（指定したブレイクポイントに基づく現在のデバイスを返す：pc/tb/sp）
+*/
+
+  /* スクロール時に実行 */
+  scrollHandler () {
+    //console.info(this.win.scrollTop,this.win.scrollBottom);
+  }
+
+  /* 画面リサイズ時に実行 */
+  resetHandler () {
+    //console.info(this.win.width,this.mql);
+  }
+
+  /* ページ読み込み時に実行 */
+  loadHandler () {
+
+    /* ここでスクロールとブラウザイベントを有効にする */
+    this.enableScroll();
+
+    hljs.highlightAll();
+
+  }
+};
+
+window.appModal = window.appTemplate || new AppTemplate;
