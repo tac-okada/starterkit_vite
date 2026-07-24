@@ -1,11 +1,13 @@
 {
   "name": "starterkit_260710",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "img": "node scripts/optimize-images.js",
+    "build": "npm run img && vite build",
     "preview": "vite preview"
   },
   "keywords": [],
@@ -15,6 +17,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "fast-glob": "^3.3.3",
     "sass": "^1.101.0",
+    "sharp": "^0.35.3",
     "tailwindcss": "^4.3.3",
     "vite": "^8.1.4"
   },
