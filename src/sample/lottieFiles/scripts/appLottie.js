@@ -1,5 +1,3 @@
-import "../../../styles/base.scss";
-import "../styles/lottie.scss";
 import animationData from "./lottie-sample.json";
 import { Core } from '/src/scripts/libs/core.js';
 import lottieWeb from 'lottie-web';

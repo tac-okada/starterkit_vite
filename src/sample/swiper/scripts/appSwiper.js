@@ -1,6 +1,3 @@
-import "../../../styles/swiper-bundle.css";
-import "../../../styles/base.scss";
-import "../styles/swiper.scss";
 import { Core } from '/src/scripts/libs/core.js';
 import { Modal } from '/src/scripts/libs/modal.js';
 import Swiper from 'swiper';

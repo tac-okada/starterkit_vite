@@ -1,1 +1,0 @@
-import{t as e}from"./core-dKM1DBZ7.js";import"./base-DXnGtCV3.js";window.addEventListener(`load`,()=>{app.initialize(1024,767)}),window.app=window.app||new e;

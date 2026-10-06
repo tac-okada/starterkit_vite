@@ -1,5 +1,3 @@
-import "../../../styles/base.scss";
-import "../styles/clippath.scss";
 import { Core } from '/src/scripts/libs/core.js';
 import { ScrollTrigger } from 'gsap/ScrollTrigger.js';
 

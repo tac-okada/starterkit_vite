@@ -1,6 +1,3 @@
-import "../../styles/base.scss";
-import "../styles/template.scss";
-import "../styles/monokai-sublime.css";
 import { Core } from '/src/scripts/libs/core.js';
 import modal from '/src/scripts/libs/modal/index.js';
 import hljs from 'highlight.js';

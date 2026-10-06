@@ -128,9 +128,7 @@ Viteが以下を処理する。
 
 # 5. SCSS管理
 
-SCSSはJavaScript経由で読み込む。
-
-HTMLからCSSを直接読み込まない。
+SCSSはHTMLの`<link>`から読み込む。JSからのimportは行わない。
 
 配置：
 
@@ -138,15 +136,22 @@ HTMLからCSSを直接読み込まない。
 src/**/styles
 ```
 
-JSでの読み込み：
+HTMLでの読み込み（`<head>`内）：
 
-```js
-import "../styles/base.scss";
+```html
+<link rel="stylesheet" href="/src/styles/base.scss">
+<link rel="stylesheet" href="/src/sample/clippath/styles/clippath.scss">
 ```
 
-ViteがSCSSを処理しCSSを生成する。
+Tailwindを使うページは、SCSSとは別ファイルのまま追加する。
 
-※JSを使用しないページでも、SCSSを使用する場合は上記1行のみ記載したJSの読み込みは必須となる。
+```html
+<link rel="stylesheet" href="/src/styles/tailwind/_base.css">
+```
+
+ViteがSCSSを処理しCSSを生成する。JSを使わないページは、JSファイルが不要。
+
+※出力されるCSSの`<link>`の順序は、ソースの記述順と一致しない場合がある（Tailwindは`@layer`を使うため、通常のCSSが優先される）。
 
 
 

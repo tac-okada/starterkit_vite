@@ -1,4 +1,3 @@
-import "../../../styles/base.scss";
 import { Core } from '/src/scripts/libs/core.js';
 import { youtubeAPI } from '/src/scripts/libs/youtubeAPI.js';
 import modal from '/src/scripts/libs/modal/index.js';

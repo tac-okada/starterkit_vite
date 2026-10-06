@@ -1,5 +1,3 @@
-import "../../../styles/base.scss";
-import "../styles/video.scss";
 import movie from '../video/pixta_76524957.mp4';
 import { Core } from '/src/scripts/libs/core.js';
 import { ScrollTrigger } from 'gsap/ScrollTrigger.js';

@@ -1,5 +1,3 @@
-import "../../../styles/base.scss";
-import "../styles/filter.scss";
 import { Core } from '/src/scripts/libs/core.js';
 
 window.addEventListener('load', () => {

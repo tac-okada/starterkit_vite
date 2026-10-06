@@ -1,5 +1,3 @@
-import "../../../styles/base.scss";
-import "../styles/images_Loaded.scss";
 import { Core } from '/src/scripts/libs/core.js';
 import imagesLoaded from 'imagesloaded';
 
